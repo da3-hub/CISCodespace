@@ -1,0 +1,1 @@
+Vagrant.configure("2") do |config|\n  config.vm.box = "ubuntu/22.04"\n  \n  # Forwarded Ports\n  config.vm.network "forwarded_port", guest: 80, host: 8080\n  config.vm.network "forwarded_port", guest: 22, host: 2222\n  \n  # Additional configurations can be added here\nend\n
